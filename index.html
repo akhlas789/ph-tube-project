@@ -1,14 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/akhlas789/ph-tube-project.git
-git push -u origin main
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PH TUBE</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    /> 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav
+      class="w-11/12 mx-auto flex justify-between border-b-2 py-5 border-[#17171733]"
+    >
+      <div class="logo">
+        <img class="w-[130px]" src="./assets/Logo.png" alt="" />
+      </div>
+      <div class="logo"><button class="btn text-lg">Sort By View</button></div>
+      <div class="logo">
+        <button class="btn text-lg text-white bg-[#FF1F3D]">Blogs</button>
+      </div>
+    </nav>
+
+    <nav id="category_container" class="flex py-5 justify-center gap-5">
+      <button onclick="videoCategori()" class="btn btn-sm bg-red-500 text-white">All</button>
+    </nav>
+
+    <section
+      class="mx-auto w-11/12 grid grid-cols-4 gap-5" 
+      id="video_container"
+    >
+    <div class="col-span-full text-center flex flex-col justify-center items-center py-20">
+      <img src="./assets/Icon.png" alt="">
+      <h2 class="text-2xl font-bold">Oops!! Sorry, There is no content here</h2>
+    </div>
+    </section>
+    <script src="./script/script.js"></script>
+  </body>
 </html>
